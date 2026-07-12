@@ -10,6 +10,8 @@ public class AddToCard
 {
 	public WebDriver driver;
 
+	// public string name="this is the add to prodcut file "
+
 	public AddToCard(WebDriver driver)
 	{
 		this.driver=driver;
